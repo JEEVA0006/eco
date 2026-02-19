@@ -1,0 +1,53 @@
+# Node.js
+backend/node_modules/
+backend/.env
+backend/npm-debug.log*
+backend/yarn-debug.log*
+backend/yarn-error.log*
+
+# Flutter
+eco_track/.dart_tool/
+eco_track/.flutter-plugins
+eco_track/.flutter-plugins-dependencies
+eco_track/.packages
+eco_track/build/
+eco_track/ios/Pods/
+eco_track/ios/.symlinks/
+eco_track/ios/Flutter/Flutter.framework
+eco_track/ios/Flutter/Flutter.podspec
+eco_track/.ios/
+eco_track/.android/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Keys and certificates
+*.jks
+*.keystore
+*.p12
+*.key
+*.pem
+key.properties
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Testing
+coverage/
+.nyc_output/
+
+# Misc
+*.bak
+*.tmp
+.cache/
